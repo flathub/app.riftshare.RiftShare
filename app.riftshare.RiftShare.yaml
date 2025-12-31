@@ -20,11 +20,6 @@ finish-args:
   - '--talk-name=org.freedesktop.Notifications'
 modules:
   - name: riftshare
-    sources:
-      - type: archive
-        url: "https://github.com/achhabra2/riftshare/releases/download/v0.1.9/riftshare-vendored.tar.gz"
-        sha256: 75d477933e93cfa448cd467d7508381922436c3a327b3b178a1549036e7cb5ac
-        strip-components: 1
     buildsystem: simple
     build-commands:
       - go build -tags desktop,production -ldflags "-w -s" -o RiftShare
@@ -32,3 +27,10 @@ modules:
       - install -Dm644 build/linux/app.riftshare.RiftShare.desktop /app/share/applications/app.riftshare.RiftShare.desktop
       - install -Dm644 build/linux/app.riftshare.RiftShare.png /app/share/icons/hicolor/512x512/apps/app.riftshare.RiftShare.png
       - install -Dm644 build/linux/app.riftshare.RiftShare.metainfo.xml /app/share/metainfo/app.riftshare.RiftShare.metainfo.xml
+    sources:
+      - type: archive
+        url: "https://github.com/achhabra2/riftshare/releases/download/v0.1.9/riftshare-vendored.tar.gz"
+        sha256: 75d477933e93cfa448cd467d7508381922436c3a327b3b178a1549036e7cb5ac
+        strip-components: 1
+      - type: patch
+        path: fix-appdata.patch

@@ -1,0 +1,39 @@
+From 2f7b338842959dfbcc02c735bb8d55a72b0c21e8 Mon Sep 17 00:00:00 2001
+From: Sabri Ünal <yakushabb@gmail.com>
+Date: Tue, 30 Dec 2025 00:53:15 +0300
+Subject: [PATCH] Fix appdata paper cuts
+
+---
+ build/linux/app.riftshare.RiftShare.metainfo.xml | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/build/linux/app.riftshare.RiftShare.metainfo.xml b/build/linux/app.riftshare.RiftShare.metainfo.xml
+index b1c8a9b..497321a 100644
+--- a/build/linux/app.riftshare.RiftShare.metainfo.xml
++++ b/build/linux/app.riftshare.RiftShare.metainfo.xml
+@@ -27,6 +27,7 @@
+   </description>
+     
+     <launchable type="desktop-id">app.riftshare.RiftShare.desktop</launchable>
++    <developer_name>achhabra2</developer_name>
+     <screenshots>
+       <screenshot type="default">
+         <image>https://raw.githubusercontent.com/achhabra2/riftshare/main/docs/screenshots/riftshare-linux.png</image>
+@@ -41,6 +42,7 @@
+ 
+     <url type="homepage">https://riftshare.app</url>
+     <url type="bugtracker">https://github.com/achhabra2/riftshare/issues</url>
++    <url type="vcs-browser">https://github.com/achhabra2/riftshare</url>
+     <content_rating type="oars-1.1" />
+     
+     <releases>
+@@ -65,4 +67,4 @@
+         </description>
+       </release>
+     </releases>
+-  </component>
+\ No newline at end of file
++  </component>
+--
+libgit2 1.7.2
+
